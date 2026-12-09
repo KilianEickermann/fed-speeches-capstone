@@ -37,4 +37,4 @@ Dependencies are listed in `requirements.txt`. Tested from a clean start with Py
 
 ## Use of generative AI
 
-Generative AI tools were used to assist with the coding, structuring, formatting and presentation of this project, including the organisation and transfer of results into the report and the presentation. All calculations, figures and substantive analysis were independently prepared and verified by me.
+Generative AI tools (Claude, Anthropic) were used to assist with the coding, structuring, formatting and presentation of this project, including the organisation and transfer of results into the report and the presentation. All calculations, figures and substantive analysis were independently prepared and verified by me.
