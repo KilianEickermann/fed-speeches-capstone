@@ -1,0 +1,11 @@
+# Tested with Python 3.13; Google Colab's preinstalled versions also work.
+pandas>=2.2
+numpy
+scipy
+scikit-learn
+statsmodels
+tensorflow
+matplotlib
+openpyxl
+pyarrow
+joblib
